@@ -1,0 +1,26 @@
+{
+  "geode": "3.0.0",
+  "version": "1.0.0",
+  "name": "Custom Utils",
+  "developer": "chillbitcontact-sys",
+  "description": "A comprehensive utility mod for Geometry Dash with gameplay aids, autoclickers, and advanced features",
+  "settings": {
+    "gameplay-tab": {
+      "type": "bool",
+      "default": true
+    },
+    "physics-tab": {
+      "type": "bool",
+      "default": true
+    },
+    "visual-tab": {
+      "type": "bool",
+      "default": true
+    },
+    "repeat-clicks-tab": {
+      "type": "bool",
+      "default": true
+    }
+  },
+  "dependencies": []
+}
