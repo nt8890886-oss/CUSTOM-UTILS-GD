@@ -161,17 +161,25 @@ class $modify(UtilsPauseLayer, PauseLayer) {
     void customSetup() {
         PauseLayer::customSetup();
 
-        auto menu = this->getChildByID("left-button-menu");
-        if (!menu) return;
+        CCNode* sprite = CCSprite::create("logo-button.png"_spr);
+        // khong tai duoc logo thi hien chu CU
+        if (!sprite) sprite = ButtonSprite::create("CU");
 
-        auto sprite = CCSprite::create("logo-button.png"_spr);
-        if (!sprite) return;
         auto button = CCMenuItemSpriteExtra::create(
             sprite, this, menu_selector(UtilsPauseLayer::onCustomUtils)
         );
         button->setID("custom-utils-button"_spr);
-        menu->addChild(button);
-        menu->updateLayout();
+
+        if (auto menu = this->getChildByID("left-button-menu")) {
+            menu->addChild(button);
+            menu->updateLayout();
+        } else {
+            // khong co menu trai thi tu tao menu rieng
+            auto own = CCMenu::create();
+            own->setPosition({100.f, CCDirector::get()->getWinSize().height - 30.f});
+            own->addChild(button);
+            this->addChild(own, 10);
+        }
     }
 
     void onCustomUtils(CCObject*) {
