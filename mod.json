@@ -1,26 +1,28 @@
 {
-  "geode": "3.0.0",
-  "version": "1.0.0",
+  "geode": "6.1.0",
+  "gd": { "ios": "2.2091" },
+  "id": "chillbitcontact-sys.custom-utils",
+  "version": "v1.0.0",
   "name": "Custom Utils",
   "developer": "chillbitcontact-sys",
-  "description": "A comprehensive utility mod for Geometry Dash with gameplay aids, autoclickers, and advanced features",
-  "settings": {
-    "gameplay-tab": {
-      "type": "bool",
-      "default": true
-    },
-    "physics-tab": {
-      "type": "bool",
-      "default": true
-    },
-    "visual-tab": {
-      "type": "bool",
-      "default": true
-    },
-    "repeat-clicks-tab": {
-      "type": "bool",
-      "default": true
-    }
+  "description": "Noclip, autoclicker and control utilities",
+  "resources": {
+    "files": ["resources/*.png"]
   },
-  "dependencies": []
+  "settings": {
+    "click-green-orbs": { "type": "bool", "name": "Click Green Dash Orbs", "default": false },
+    "click-black-orbs": { "type": "bool", "name": "Click Black Orbs", "default": false },
+    "straight-fly": { "type": "bool", "name": "Auto Straight Fly", "default": false },
+    "straight-ufo": { "type": "bool", "name": "Auto Straight UFO", "default": false },
+    "slope-spam": { "type": "bool", "name": "Slope Wave Spam (Beta)", "default": false },
+    "gap-spam": { "type": "bool", "name": "Moving Wave Gap Spam", "default": false },
+    "noclip": { "type": "bool", "name": "Noclip", "default": false },
+    "autoclicker-p1": { "type": "bool", "name": "Autoclicker P1", "default": false },
+    "autoclicker-p2": { "type": "bool", "name": "Autoclicker P2", "default": false },
+    "cps": { "type": "int", "name": "Clicks per second", "default": 10, "min": 1, "max": 30 },
+    "extra-clicks": { "type": "bool", "name": "Extra Clicks", "default": false },
+    "2p-link": { "type": "bool", "name": "2P Control Link", "default": false },
+    "delayed-link": { "type": "bool", "name": "Delayed 2P Link", "default": false },
+    "link-delay": { "type": "int", "name": "Link delay (ms)", "default": 100, "min": 10, "max": 1000 }
+  }
 }
