@@ -30,6 +30,7 @@ workflows:
           cmake -B build -G Ninja \
             -DCMAKE_BUILD_TYPE=Release \
             -DCMAKE_SYSTEM_NAME=iOS \
+            -DCMAKE_OSX_SYSROOT="$(xcrun --sdk iphoneos --show-sdk-path)" \
             -DGEODE_TARGET_PLATFORM=iOS \
             -DGEODE_DONT_INSTALL_MODS=ON
           cmake --build build --config Release --parallel
