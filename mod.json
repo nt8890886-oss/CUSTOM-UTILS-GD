@@ -2,10 +2,13 @@
   "geode": "6.1.0",
   "gd": { "ios": "2.2091" },
   "id": "chillbitcontact-sys.custom-utils",
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "name": "Custom Utils",
   "developer": "chillbitcontact-sys",
   "description": "Noclip, autoclicker and control utilities",
+  "dependencies": {
+    "geode.node-ids": ">=v1.21.0"
+  },
   "resources": {
     "files": ["resources/*.png"]
   },
